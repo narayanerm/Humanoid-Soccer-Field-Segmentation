@@ -1,0 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cu124
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==10.4.0
+tqdm==4.66.5
+matplotlib==3.9.2
+torch==2.5.1
+torchvision==0.20.1
+segmentation-models-pytorch==0.3.4
+albumentations==1.4.21
+onnx==1.17.0
+onnxruntime==1.19.2
+openvino==2024.4.0
+ipykernel==6.29.5
